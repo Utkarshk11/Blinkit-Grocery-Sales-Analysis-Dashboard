@@ -36,4 +36,24 @@ The project transforms raw grocery sales data into meaningful visual insights, h
 - Sales performance monitoring through KPI cards.
 - Item-level and product category analysis.
 - Outlet-wise sales comparison.
-- Outlet
+- Outlet establishment trend analysis.
+- Sales distribution by outlet size and location tier.
+- Fat content-based product sales analysis.
+- Interactive filters for dynamic data exploration.
+
+## 📌 Key Outcomes
+
+- Consolidated **$1.20M in total sales** into an interactive dashboard.
+- Analyzed **8,523 grocery items** to understand product-level performance.
+- Explored sales patterns across multiple outlet categories.
+- Evaluated the contribution of different product and outlet segments.
+- Developed an interactive reporting solution to support data-driven business analysis.
+
+## 💡 Skills Demonstrated
+
+Power BI | Data Analytics | Data Cleaning | Power Query | DAX | Data Visualization | Data Modeling | Business Intelligence | KPI Reporting | Sales Analysis
+
+---
+
+**Project Category:** Business Intelligence & Data Analytics  
+**Developed Using:** Microsoft Power BI
