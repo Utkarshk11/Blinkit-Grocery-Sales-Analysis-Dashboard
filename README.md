@@ -41,6 +41,12 @@ The project transforms raw grocery sales data into meaningful visual insights, h
 - Fat content-based product sales analysis.
 - Interactive filters for dynamic data exploration.
 
+## 🖥️ Dashboard Preview
+
+<img width="1397" height="802" alt="Screenshot 2026-12-06 201629" src="https://github.com/user-attachments/assets/090056ff-8e7a-4c92-85d2-2271c8a658b9" />
+
+
+
 ## 📌 Key Outcomes
 
 - Consolidated **$1.20M in total sales** into an interactive dashboard.
